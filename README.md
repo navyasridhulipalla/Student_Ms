@@ -159,8 +159,3 @@ Work step by step.
 9. Test the application and fix errors.
 10. Do not move to the next major stage until I approve the current stage.
 
-I am a beginner Python developer, so explain technical concepts clearly.
-
-**Final Goal:**
-
-Deliver a professional, reliable, well-documented Student Management System that I can confidently upload to GitHub, add to my resume, demonstrate in college, and explain during technical interviews.
